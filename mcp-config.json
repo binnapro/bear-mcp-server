@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "bear": {
+      "command": "node",
+      "args": ["/path/to/bear-mcp-server/dist/index.js"],
+      "env": {}
+    }
+  }
+}
